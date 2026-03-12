@@ -1,4 +1,4 @@
-Ajit-kumar
+# Ajit-kumar
 
 # Day 1: Logs & Metrics Foundation
 
@@ -15,10 +15,8 @@ Both successful and failed outcomes are measured using a Micrometer `Counter` wi
 ## Visual Proof
 
 ### 1. Custom Prometheus Counter Visualization
-*(Please insert screenshot of Grafana Dashboard visualizing the custom `inventory_requests_total` counter grouped by `status` here)*
+
 
 ### 2. Structured Logs Query in Grafana Explore
-*(Please insert screenshot of Grafana Explore querying the structured JSON logs from Loki here)*
 
 ### 3. Raw JSON Structured Logs
-*(Please insert screenshot of the Terminal/Console outputting the raw JSON structured logs here)*
