@@ -14,9 +14,16 @@ Both successful and failed outcomes are measured using a Micrometer `Counter` wi
 
 ## Visual Proof
 
-### 1. Custom Prometheus Counter Visualization
+### 1. A screenshot of a Grafana Dashboard visualizing your custom Prometheus Counter
+<img width="1554" height="889" alt="Screenshot from 2026-03-11 17-57-47" src="https://github.com/user-attachments/assets/d3f7b79a-7e8d-412a-a9f4-1c54053201ae" />
 
 
-### 2. Structured Logs Query in Grafana Explore
+### 2. A screenshot of the Grafana Explore view querying your JSON structured logs from Loki.
+<img width="1847" height="960" alt="Screenshot from 2026-03-11 18-12-17" src="https://github.com/user-attachments/assets/15a1ca53-ed7d-471b-a859-9fe0947a9981" />
 
-### 3. Raw JSON Structured Logs
+
+### 3. A screenshot of your Terminal/Console showing the raw JSON structured logs being outputted. 
+
+<img width="1107" height="346" alt="Screenshot from 2026-03-11 18-25-38" src="https://github.com/user-attachments/assets/ee8360d2-7fb8-445c-aec1-1337f78e597f" />
+<img width="1847" height="960" alt="Screenshot from 2026-03-11 18-05-51" src="https://github.com/user-attachments/assets/43520b58-969a-4e14-8955-92c7f3be5ee3" />
+
